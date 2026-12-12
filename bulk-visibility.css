@@ -113,3 +113,21 @@
 @media(max-width:540px){.wizard-panel{padding:14px 10px}.wizard-steps button{font-size:11px}.wizard-ability-grid{grid-template-columns:minmax(65px,1fr) 54px 54px 64px;gap:5px;font-size:9px}.wizard-ability-grid input{font-size:13px;padding:5px}.wizard-ability-grid output{font-size:12px}.wizard-review-grid{grid-template-columns:minmax(0,1fr)}.wizard-footer{bottom:-22px;padding:12px 0}.wizard-footer button{font-size:13px;padding-inline:12px}.wizard-info{padding:10px;font-size:11px}.wizard-reference p{font-size:11px}}
 
 .book-prose table:has(tr:first-child>td:nth-child(5)){min-width:760px}.book-prose table:has(tr:first-child>td:nth-child(5)) td:first-child{min-width:150px}
+
+/* Single keyboard-accessible switch for the entire handbook. */
+.book-language{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin:12px 0 18px;padding:8px 14px;border:1px solid var(--line);background:var(--panel);font:12px/1.5 var(--mono)}
+.book-language b{color:var(--signal)}
+.book-language label{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;color:var(--dim)}
+.book-language label:not(:has(input:checked)) span:first-child,.book-language label:has(input:checked) span:last-child{color:var(--signal)}
+.book-language input{appearance:none;box-sizing:border-box;flex:none;width:48px;height:28px;margin:0;border:1px solid var(--line);border-radius:20px;background:var(--bg);display:grid;align-items:center;padding:3px;cursor:pointer;color:var(--accent)}
+.book-language input::after{content:'';width:20px;height:20px;border-radius:50%;background:currentColor;transform:translateX(0)}
+.book-language input:checked{border-color:var(--accent)}.book-language input:checked::after{transform:translateX(20px)}
+.book-language input:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+.book-language label:focus-within{color:var(--text)}
+.book-reading-group{padding:16px 0 0;margin:26px 0 35px;border-top:2px solid var(--line)}
+.book-group-title,.book-species-group>h4{font:600 17px/1.6 var(--mono);color:var(--accent);margin:0 0 12px}
+.book-reading-group .book-topic{margin:18px 0 26px;padding-top:13px}
+.book-species-group{margin:20px 0 28px}
+.book-species-trait h5{font:600 14px/1.6 var(--mono);color:var(--signal);margin:0 0 6px}
+.book-species-trait{scroll-margin-top:24px}
+@media(max-width:450px){.book-language{gap:2px;padding-inline:10px;font-size:11px}.book-language label{gap:8px}.book-group-title,.book-species-group>h4{font-size:14px}}
